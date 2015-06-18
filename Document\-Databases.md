@@ -3,6 +3,8 @@ Document Databases
 Choosing between DocumentDB and 3rd-party Document Stores
 ---------------------
 
+*Disclaimer - this is a work in progress. Just my ramblings right now.*
+
 Azure offers DocumentDB, a native document database engine as-a-service. The purpose of this document is to help guide you toward a decision between the two although, ultimately, this is *only guidance* - you'll need to make the call.
 
 **Note: This guidance is still under development**
